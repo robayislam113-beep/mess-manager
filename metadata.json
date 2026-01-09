@@ -1,0 +1,7 @@
+{
+  "name": "MessMaster Pro",
+  "description": "A comprehensive mess management system to track meals, markets, deposits, and calculate meal rates with invoice generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
